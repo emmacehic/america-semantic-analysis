@@ -1,0 +1,22 @@
+Analysis of the word 'america' in Trump speeches
+==========================================================
+
+The word 'america' appears 402 times
+
+Top nearby words in Trump speeches:
+
+- rebuilding: frequency = 6, pmi = 7.2926
+- goal: frequency = 6, pmi = 7.1321
+- bless: frequency = 14, pmi = 7.1106
+- death: frequency = 8, pmi = 6.4028
+- god: frequency = 18, pmi = 6.3212
+- guidelines: frequency = 6, pmi = 6.0581
+- class: frequency = 5, pmi = 5.9076
+- interests: frequency = 5, pmi = 5.9076
+- proud: frequency = 9, pmi = 5.8153
+- make: frequency = 27, pmi = 5.8085
+- making: frequency = 9, pmi = 5.7171
+- safe: frequency = 8, pmi = 5.6453
+- strong: frequency = 10, pmi = 5.5321
+- always: frequency = 13, pmi = 5.4187
+- keep: frequency = 8, pmi = 5.4028

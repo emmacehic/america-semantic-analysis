@@ -1,0 +1,18 @@
+
+[project]
+name = "america-analysis" 
+version = "0.1.0" 
+description = "Analysis of the word america in Obama and Trump speeches." 
+readme = "README.md"
+requires-python = ">=3.9" 
+dependencies = ["nltk" , "matplotlib" ]
+
+[project.scripts]
+america-analysis = "america_analysis:main"
+
+[tool.setuptools]
+py-modules = ["america_analysis"]
+
+[build-system]
+requires = ["setuptools" ]
+build-backend = "setuptools.build_meta"

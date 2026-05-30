@@ -1,0 +1,17 @@
+
+Interpretation
+
+The analysis of the keyword 'America' in the speeches of Barack Obama and Donald Trump shows clear differences in how both speakers use language and present their political messages.
+
+The results show that Obama's most strongly associated words ('remains', 'largest', and 'immigrants') are more connected to topics like stability, global position, and social issues. This result also fits the findings from corpus-based research, which describe Obama as focusing more on structured, policy-related topics such as the economy, society, and international relations (Szczyglowska, p.101-102). In comparison to Trump, his speaking style is generally more organised and idea-focused. He is more referential and content-based and  does not rely heavily on emotional framing (Szczyglowska, p.107).
+
+In comparison, Trump's results differ significantly from Obama's. Trump's most strongly associated words are 'rebuilding', 'goal', and 'bless'. This suggests a more action-focused and emotional way of speaking. This result also matches findings, which show that Trump often uses stronger and more emotional language to connect with his audience (Szczyglowska, p.102-103). His speeches are usually more personal and subjective. They focus more on emotions than on detailed policy explanations (Szczyglowska, p.111).
+
+Overall, the comparison shows that Obama's language is more formal, structured and focuses more on collective and institutional topics. In contrast to this, Trump's language is more direct and informal. He focuses more on personal expression and emotion. This supports the idea that Obama can be seen as 'serious, objective and organised speaker', while Trump appears more as an 'emotion-driven, subjective and fraternising speaker' in his way of communication (Szczyglowska, p.93).
+
+In conclusion, the results of the analysis match existing research in political discourse. The differences which are shown in both the keyword analysis, as well as in their visualisation in the plots, highlight the clear stylistic and thematic differences between the two speakers. This shows how language can be used in different ways to shape political messages and to influence audiences.
+
+
+Reference:
+
+Szczygłowska, T. (2022). Exploring Obama’s and Trump’s political discourse through the lens of wordlists, keywords and clusters. Brno Studies in English, 48(2), 93–116.

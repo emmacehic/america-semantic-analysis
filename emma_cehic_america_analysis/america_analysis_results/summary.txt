@@ -1,0 +1,43 @@
+Analysis of the word 'america' in Obama and Trump speeches
+===========================================================
+
+Keyword counts:
+
+Obama: 'america' appears 623 times
+Trump: 'america' appears 402 times
+
+Top nearby words in Obama speeches:
+
+- remains: frequency = 5, pmi = 5.8605
+- largest: frequency = 6, pmi = 5.7609
+- immigrants: frequency = 6, pmi = 5.7214
+- always: frequency = 16, pmi = 5.6044
+- commitment: frequency = 9, pmi = 5.5616
+- across: frequency = 14, pmi = 5.3851
+- success: frequency = 6, pmi = 5.2584
+- built: frequency = 8, pmi = 5.2374
+- interest: frequency = 6, pmi = 5.2029
+- stronger: frequency = 5, pmi = 5.1132
+- alone: frequency = 5, pmi = 5.0829
+- interests: frequency = 5, pmi = 5.024
+- needs: frequency = 5, pmi = 4.9674
+- allies: frequency = 6, pmi = 4.8865
+- best: frequency = 10, pmi = 4.8734
+
+Top nearby words in Trump speeches:
+
+- rebuilding: frequency = 6, pmi = 7.2926
+- goal: frequency = 6, pmi = 7.1321
+- bless: frequency = 14, pmi = 7.1106
+- death: frequency = 8, pmi = 6.4028
+- god: frequency = 18, pmi = 6.3212
+- guidelines: frequency = 6, pmi = 6.0581
+- class: frequency = 5, pmi = 5.9076
+- interests: frequency = 5, pmi = 5.9076
+- proud: frequency = 9, pmi = 5.8153
+- make: frequency = 27, pmi = 5.8085
+- making: frequency = 9, pmi = 5.7171
+- safe: frequency = 8, pmi = 5.6453
+- strong: frequency = 10, pmi = 5.5321
+- always: frequency = 13, pmi = 5.4187
+- keep: frequency = 8, pmi = 5.4028

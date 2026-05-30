@@ -1,0 +1,22 @@
+Analysis of the word 'america' in Obama speeches
+==========================================================
+
+The word 'america' appears 623 times
+
+Top nearby words in Obama speeches:
+
+- remains: frequency = 5, pmi = 5.8605
+- largest: frequency = 6, pmi = 5.7609
+- immigrants: frequency = 6, pmi = 5.7214
+- always: frequency = 16, pmi = 5.6044
+- commitment: frequency = 9, pmi = 5.5616
+- across: frequency = 14, pmi = 5.3851
+- success: frequency = 6, pmi = 5.2584
+- built: frequency = 8, pmi = 5.2374
+- interest: frequency = 6, pmi = 5.2029
+- stronger: frequency = 5, pmi = 5.1132
+- alone: frequency = 5, pmi = 5.0829
+- interests: frequency = 5, pmi = 5.024
+- needs: frequency = 5, pmi = 4.9674
+- allies: frequency = 6, pmi = 4.8865
+- best: frequency = 10, pmi = 4.8734
